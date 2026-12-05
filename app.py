@@ -29,7 +29,7 @@ if st.button("Buat Kode QR", type="primary"):
         st.warning("⚠️ Silakan masukkan teks atau tautan URL terlebih dahulu.")
     else:
         # Konfigurasi objek QRCode
-        qr = qrcode.QRCode(
+        (
             version=1,
             error_correction=qrcode.constants.ERROR_CORRECT_L,
             box_size=box_size,
