@@ -1,5 +1,4 @@
 from io import BytesIO
-import qrcode
 import streamlit as st
 
 # Konfigurasi halaman
