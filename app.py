@@ -27,16 +27,6 @@ with st.expander("⚙️ Pengaturan Tampilan (Opsional)"):
 if st.button("Buat Kode QR", type="primary"):
     if data_input.strip() == "":
         st.warning("⚠️ Silakan masukkan teks atau tautan URL terlebih dahulu.")
-    else:
-        # Konfigurasi objek QRCode
-        (
-            version=1,
-            error_correction=qrcode.constants.ERROR_CORRECT_L,
-            box_size=box_size,
-            border=border,
-        )
-        qr.add_data(data_input)
-        qr.make(fit=True)
 
         # Membuat gambar QR dengan warna pilihan
         img = qr.make_image(fill_color=fill_color, back_color=back_color)
