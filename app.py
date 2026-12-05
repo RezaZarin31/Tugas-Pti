@@ -1,14 +1,5 @@
-import subprocess
-import sys
-
-# Instal otomatis pustaka qrcode dan pillow jika belum ada di server
-try:
-    import qrcode
-except ImportError:
-    subprocess.check_call([sys.executable, "-m", "pip", "install", "qrcode[pil]"])
-    import qrcode
-
 from io import BytesIO
+import qrcode
 import streamlit as st
 
 st.set_page_config(page_title="Generator Kode QR", page_icon="📱", layout="centered")
